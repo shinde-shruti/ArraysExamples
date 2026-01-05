@@ -9,6 +9,7 @@ class ArrayTraversing{
 			
 		}
 		System.out.println(Arrays.toString(arr));
+		
         System.out.println();
 		//using while loop
 		int []aa={100,200,300,400,500};

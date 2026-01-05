@@ -1,4 +1,4 @@
-//prgm for ratation of an array
+//prgm for ratation of an array in cliock wise direction
 import java.util.*;
 class ArrayRotationClockwise{
 	public static void main(String[] args) {

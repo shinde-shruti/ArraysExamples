@@ -8,7 +8,8 @@ class SecondSmallestElementSorted{
 		}
 
 		Arrays.sort(arr);
-		System.out.println(Arrays.toString(arr));
+		System.out.println(
+			Arrays.toString(arr));
          
 		int min=smallest(arr);
 		System.out.println("second Smallest : "+min);

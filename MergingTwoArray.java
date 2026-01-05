@@ -10,16 +10,18 @@ class MergingTwoArray{
 
 		int []c=new int[a.length+b.length];
         //add elements of Array a:
-		// int index=0;
-		// for (int i=0;i<a.length ;i++ ) {
-		// 	c[index++]=a[i];
-		// }
-		// //System.out.println("C : "+Arrays.toString(c));
-        // //add elements of Array b:
-		// for (int i=0;i<b.length ;i++ ) {
-		// 	c[index++]=b[i];
-		// }
-		// System.out.println("C : "+Arrays.toString(c));
+		int index=0;
+		for (int i=0;i<a.length ;i++ ) {
+			c[index++]=a[i];
+		}
+		//System.out.println("C : "+Arrays.toString(c));
+        //add elements of Array b:
+		for (int i=0;i<b.length ;i++ ) {
+			c[index++]=b[i];
+		}
+
+		
+		System.out.println("C : "+Arrays.toString(c));
        
 
        //2nd way 
@@ -37,6 +39,6 @@ class MergingTwoArray{
 			}
 		}
 		System.out.println("C : "+Arrays.toString(c));
-		
+
 	}
 }

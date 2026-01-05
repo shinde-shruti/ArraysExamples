@@ -14,8 +14,7 @@ class LengthImplementation{
 			}
 		}
 		System.out.println("Length Of Array :"+length);
-
-
+		
 		//2nd Way using ForEach loop
 		int length1=0;
          for (int ele :arr)  

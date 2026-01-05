@@ -11,7 +11,7 @@ class FirstSmallestElementsSorted{
         System.out.println("Sorted Array : "+Arrays.toString(arr));
         
         	int min=arr[0];
-        System.out.println("First largest element : "+min);
+        System.out.println("First Smallest element : "+min);
         
 	}
 }

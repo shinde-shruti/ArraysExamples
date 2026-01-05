@@ -5,7 +5,7 @@ class SumOfElement{
 		int sum=0;
 		for (byte ele : arr ) 
 			sum+=ele;
-		System.out.println(ele);
+		System.out.println(sum);
 		
 	}
 }

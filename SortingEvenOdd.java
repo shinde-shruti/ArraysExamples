@@ -1,4 +1,4 @@
-//prgm for sort the even and odd elements seperatoly
+//prgm for sort the even and odd elements seperatly
 import java.util.Arrays;
 class SortingEvenOdd{
 	public static void main(String[] args) {
@@ -7,6 +7,7 @@ class SortingEvenOdd{
 		int cnt=arr.length;
 		for (int i=0;i<cnt ;i++ ) {
 			cnt--;
+			
 			if (arr[i]%2==0) {
 				int j=i+1;
 				while(j<arr.length-1){

@@ -10,7 +10,7 @@ class TraversingOnTwoDiamention{
 			}
 			System.out.println();
 		}
-        System.out.println("_______________________");
+        System.out.println("");
 		//using while loop
 		int [][]arr1={{100,200,300},{400,500},{600,700,800}};
 
@@ -24,7 +24,6 @@ class TraversingOnTwoDiamention{
 			k++;
 			System.out.println();
 		}
-        System.out.println("_______________________");
 
 		//using do while loop
 
@@ -40,7 +39,6 @@ class TraversingOnTwoDiamention{
           	System.out.println();
           }while(a<arr2.length);
           
-        System.out.println("_______________________");
           
 
           // using forEach loop

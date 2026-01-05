@@ -14,6 +14,7 @@ class NegativePositiveElements{
 		int []negArr=new int [negCnt];
 		int []posArr=new int [posCnt];
 		int n=0,p=0;
+		
         for (int i=0;i<arr.length ;i++ ) {
         	if(arr[i]>0)
         		posArr[p++]=arr[i];
